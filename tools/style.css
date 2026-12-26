@@ -47,6 +47,7 @@ mark.confirm { background: var(--pink); color: var(--void); font-weight: 700; pa
 .calc .tickbox label { margin: 0; display: inline; }
 .calc fieldset { max-width: 26rem; margin: .9rem 0; padding: 0 1rem 1rem; border: 1px solid #2a3340; border-radius: .6rem; }
 .calc legend { font-weight: 800; padding: 0 .35rem; }
+.calc fieldset.row .tickbox { display: inline-flex; margin: 0 1.5rem 0 0; }
 .error { display: block; color: var(--pink); font-weight: 700; margin-top: .3rem; }
 .calc-result:empty { display: none; }
 .calc-result h2:focus { outline: none; }
